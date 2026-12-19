@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="studio.lineform.drawing.smoke">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+    <application android:label="Lineform temporary smoke test"
+        android:testOnly="true" android:allowBackup="false"/>
+    <instrumentation android:name=".Smoke"
+        android:targetPackage="studio.lineform.drawing"
+        android:label="Lineform offline course test"/>
+</manifest>

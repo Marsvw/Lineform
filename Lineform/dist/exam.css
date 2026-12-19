@@ -1,0 +1,106 @@
+.switcher{display:inline-flex;align-items:center;padding:4px;gap:3px;border:1px solid #dbdad2;background:#efeee8;border-radius:14px}
+.switcher button{border-radius:10px;min-height:36px;min-width:108px;padding:0 17px;font-size:.91rem;color:var(--dull)}
+.switcher button[aria-pressed=true]{background:white;color:#bb3917;box-shadow:0 1px 5px #45362722}
+.switcher button:hover{color:var(--ink)}
+.hero h1{margin-top:20px}
+.choicePhase{font:500 clamp(1.46rem,2.15vw,2.15rem)/1.14 var(--serif);letter-spacing:-.045em;text-align:left;justify-content:space-between;width:100%;color:var(--ink);padding:3px 0}
+.choicePhase>.icon{color:var(--red);stroke-width:2.3}
+.choicePhase:hover,.learnLink{color:#bc3919}
+.midart .spot{background-image:url(intermediate.webp);background-size:200% 200%;height:99%}
+.midgrid{grid-template-columns:repeat(2,1fr)}
+.midgrid .pic{height:clamp(192px,17vw,250px)}
+.examLink,.examIntro{display:flex;align-items:center;justify-content:space-between;gap:25px}
+.examLink{padding:23px 24px;background:#f5eee3;border:1px solid #ebe0d0;border-radius:16px;margin-bottom:40px}
+.examLink p,.testrow p{font-size:.94rem;margin-top:5px}
+.examIntro h1{margin-top:14px}.examIntro p{max-width:650px}
+.scoreband{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:18px;background:#fff;gap:10px;margin:30px 0 20px;padding:24px 0}
+.scoreband>div{border-left:1px solid var(--line);padding:0 clamp(14px,2vw,26px);display:grid;grid-template-rows:auto 1fr 6px;gap:7px}
+.scoreband>div:first-child{border-left:0}.scoreband b{font:500 2.1rem var(--serif);letter-spacing:-.06em}
+.scoreband span{font-size:.91rem;color:var(--dull)}.scoreband .meter{margin-top:4px}
+.testlist{margin:28px 0}.testrow,.examActions,.jump,.reviewLine{display:flex;gap:12px;align-items:center}
+.testrow{padding:20px 5px;border-top:1px solid var(--line);gap:21px}.testrow:last-child{border-bottom:1px solid var(--line)}
+.testrow h3{font-size:1.21rem}.emptyAction{width:42px}
+.examActions .btn{min-width:150px}.examActions .dark{min-width:140px}
+.numDisc{border-radius:50%;display:grid;width:44px;height:44px;place-items:center;background:#f6e9dd;font-size:.94rem;font-weight:650;color:#aa3315}
+.done{background:#e2eee1;color:var(--green)}
+#examPage{max-width:814px;padding:25px 0 54px}
+#examPage>.kicker{margin:22px 0 16px}
+#examPage>h1{margin-bottom:22px}
+.quizbox,.reportBlock{padding:clamp(19px,3.2vw,38px);border-radius:21px}
+.quizbox>.meter{margin:14px 0 23px}
+.quizbox h2{line-height:1.24;font-size:clamp(1.35rem,2.35vw,1.87rem)}
+.options{display:grid;gap:12px;margin:26px 0}
+.answer{background:#fff;border:1px solid #dcdcd4;border-radius:13px;text-align:left;justify-content:flex-start;gap:15px;min-height:61px;padding:14px 17px;font-weight:500;font-size:1.01rem}
+.answer span{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:var(--wash);font-size:.85rem;font-weight:670;flex:none}
+.answer:hover{border-color:#d18e76}.answer[aria-pressed=true]{background:#fff5ed;border-color:#dc5938;color:#9a2e13}
+.answer[aria-pressed=true] span{background:var(--red);color:white}
+.jump{gap:6px;margin:21px auto;flex-wrap:wrap;justify-content:center}
+.jump .iconbtn{border:1px solid var(--line);background:white;font-size:.9rem}.jump .answered{background:#e5ede3;color:#316749}.jump .currentQ{background:var(--ink);color:white}
+.reportBlock{margin-bottom:20px}.reviewLine{align-items:flex-start;gap:10px}.reviewLine svg{margin-top:2px}
+.reviewLine .learnLink{margin:6px 0 0}.result{border-top:1px solid var(--line);padding:16px 0}.result:last-child{border-bottom:1px solid var(--line)}
+.result summary{cursor:pointer;font-weight:650}.result summary .icon{vertical-align:middle;margin:0 8px}.result summary.correction{color:#b6411f}.result .stack{margin:12px 0 8px 22px;gap:12px;align-items:flex-start}
+#reviewImage{max-height:370px;object-fit:contain}
+@media(max-width:1100px){.nav nav{gap:14px}.nav nav button{gap:7px}.navtools{gap:6px}}
+@media(max-width:960px){.testrow{display:grid;grid-template-columns:auto 1fr;gap:13px}.examActions{grid-column:2;gap:8px}.emptyAction{display:none}.nav nav .icon{display:none}.nav nav{gap:14px}.nav nav button{font-size:.87rem}}
+@media(max-width:780px){.scoreband{grid-template-columns:1fr 1fr;gap:24px 0;padding:18px 0}.scoreband>div:nth-child(odd){border:none}.scoreband b{font-size:1.8rem}.examIntro,.examLink{flex-wrap:wrap;gap:18px}.hero .switcher button{min-width:88px;padding:0 10px}.hero h1{margin-top:15px}.examActions{grid-column:1/-1}.midgrid .pic{height:176px}}
+@media(max-width:570px){.hero .switcher{display:flex;width:max-content;margin:auto}.midgrid{grid-template-columns:1fr}.nav nav button{font-size:clamp(.72rem,3.3vw,.86rem)}.nav nav{gap:7px}.examActions .btn,.examActions .dark{min-width:0;padding:0 11px;flex:1;font-size:.85rem;gap:5px}.testrow h3{font-size:1.08rem}.scoreband span{font-size:.82rem}.quizbox .btn{padding:0 12px;font-size:.87rem}.answer{padding:12px 10px;gap:10px;font-size:.95rem}.jump{gap:5px}.choicePhase{font-size:1.42rem}.brief>.between{width:100%}.brief>h2{font-size:1.4rem}.scoreband>div{padding:0 12px}.result .stack{margin-left:2px}.quizbox .between{gap:5px}.switcher button{min-width:90px}.testrow p{font-size:.86rem}}
+
+
+/* Assessment overview and review on the same type scale as the course. */
+.assessmentIntro{display:grid;grid-template-columns:1.14fr 1fr;gap:18px;margin-top:26px}
+.assessmentIntro>div{display:flex;flex-direction:column;align-items:flex-start;gap:12px;border:1px solid var(--line);border-radius:var(--rad);background:white;padding:clamp(17px,2.6vw,30px)}
+.assessmentIntro>.visualIntro{background:#e9f0e9;border-color:#dae5da}
+.assessmentIntro>.visualIntro .kicker{color:#356548}
+.assessmentIntro .meter{width:100%}
+.assessmentIntro h2{font-size:clamp(1.33rem,2.15vw,1.82rem)}
+.assessmentIntro .btn{margin-top:auto;text-align:left;padding-block:9px;min-height:45px;height:auto}
+.gradGrid{display:grid;grid-template-columns:1fr 1fr;gap:0 25px;margin:20px 0 42px}
+.gradArea{display:flex;gap:14px;text-align:left;padding:15px 3px;min-height:75px;border-bottom:1px solid var(--line)}
+.gradArea:hover,.gradSheet:hover{background:#f3f0e8}
+.gradArea .numDisc{width:38px;height:38px;flex:0 0 38px}
+.gradArea b{font-weight:580}
+.gradArea small{display:block;margin-top:4px;color:var(--dull);font-size:.87rem}
+.gradBrief{border-top:1px solid var(--line);padding-top:21px;display:grid;gap:11px}
+.gradBrief .btn{justify-self:start}
+.examNote{white-space:pre-wrap;overflow-wrap:anywhere}
+.examRequired{font-size:.78rem;font-weight:680;background:#f6e5d9;color:#9d3919;border-radius:5px;padding:2px 5px}
+.examRubric{font-size:.91rem}
+.examRubric summary{cursor:pointer;padding:10px 0;font-weight:620}
+.examRubric .stack{margin-top:8px}
+.examCompare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px}
+.gradSheet{display:flex;flex-direction:column;align-items:flex-start;gap:5px;text-align:left;padding:7px;border:1px solid var(--line);border-radius:14px;min-width:0}
+.gradSheet .work{display:block;width:100%}
+.gradSheet span{font-size:.88rem;color:var(--dull)}
+.examPast{padding-top:12px;overflow-wrap:anywhere}
+.examHistory{margin:20px 0}
+.examHistory summary{cursor:pointer;font-weight:620}
+.examForward{white-space:normal;height:auto;min-height:44px;padding-block:10px;text-align:left}
+#examPage>.examForward{margin-bottom:20px}
+.answerPrompt{margin:0 0 12px}
+.diagnostic{width:100%;max-width:600px;display:block;margin:18px auto 0;background:#f8f5ed;border:1px solid #e8e1d6;border-radius:16px}
+.visualTest .answer{min-height:50px;padding-block:10px}
+.visualTest .options{gap:8px;margin:14px auto 20px}
+.visualTest .diagnostic{max-height:27vh;min-height:118px}
+.result .diagnostic{margin:0}
+@media(max-width:740px){
+ .assessmentIntro,.gradGrid{grid-template-columns:1fr}
+ .gradArea{padding:12px 0;gap:11px}
+ .assessmentIntro .btn{font-size:.93rem}
+ .gradArea small{font-size:.83rem}
+ .exam .examIntro .switcher button{padding:0 9px}
+ .gradBrief{padding-top:17px}
+ .gradBrief .btn{width:100%}
+}
+
+
+@media(min-width:900px) and (max-height:950px){
+ #examPage:has(.visualTest){max-width:1120px;padding-top:14px}
+ #examPage:has(.visualTest)>.kicker{margin:10px 0}
+ .visualTest{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;align-items:center;padding:clamp(18px,2.1vw,28px)}
+ .visualTest>.between,.visualTest>h2,.visualTest>.meter{grid-column:1/-1}
+ .visualTest>.meter{margin:9px 0 15px}
+ .visualTest .diagnostic{margin:12px auto}
+ .visualTest .options{margin:18px 0}
+ .visualTest .answer{font-size:.96rem;text-align:left}
+}
+

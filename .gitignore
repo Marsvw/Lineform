@@ -1,0 +1,14 @@
+tmp/
+__pycache__/
+windows/release/
+android/output/
+*.apk
+*.p12
+*.jks
+*.dpapi
+*.keystore
+*.pem
+.env*
+Lineform.html
+Lineform-*.zip
+Lineform-deployment.tar.gz

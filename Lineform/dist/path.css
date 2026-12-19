@@ -1,0 +1,42 @@
+.skillPath,.evidencePath{margin:24px 0 16px;gap:24px;padding:24px 26px;border-radius:var(--rad);background:#edf2ea;border:1px solid #d7e2d3}
+.skillPath h3{font:530 1.65rem/1.1 var(--serif);letter-spacing:-.035em;margin:6px 0 10px}
+.skillPath p{max-width:62ch;color:#505b50;font-size:.95rem}.skillPath .row{flex-shrink:0;flex-wrap:wrap}.skillPath .btn.outline{background:transparent;border-color:#b8c9b3}
+.evidencePath{gap:12px}.stageTiles{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.stageTiles button{background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:12px;display:block;text-align:left;font-size:.88rem;align-self:stretch}
+.stageTiles button[disabled]{opacity:1;color:var(--dull)}.stageTiles button:not(:disabled):hover{box-shadow:0 2px 8px #06290924}
+.stageTiles strong{display:block;font:540 1.9rem/1.2 var(--serif)}
+.lesson small,.sideLink small,.sourceLink small{display:block;color:var(--dull);font-weight:470;font-size:.8rem}
+.sideLink{padding:12px 4px;text-align:left;justify-content:flex-start;border-top:1px solid var(--line);color:var(--green);font-size:.86rem}
+.drillStep{margin:5px auto 12px 38px;color:var(--green);text-align:left}
+.spotStudy{display:grid;grid-template-columns:44% 1fr;align-items:center;gap:16px}
+.spotStudy .picTitle,.spotStudy .firstMark{display:none}.spotStudy h3{margin:5px 0}
+.evidenceCard{background:#e7eee4;padding:16px;border-radius:14px}
+.evidenceCard p,.evidenceCard button{margin-top:8px;font-size:.9rem}
+.modes{display:flex;padding:4px;gap:2px;background:var(--wash);border-radius:12px}
+.modes button{flex:1;min-height:40px;font-size:.8rem}
+.modes button[aria-pressed=true]{border-radius:9px;background:white;box-shadow:0 1px 4px #23242015}
+.phaseArt{position:relative;width:100%;border-radius:11px;background:#fffcf4;overflow:hidden}
+.phaseArt svg{position:absolute;bottom:8px;right:8px}.phaseArt img{display:block;width:100%;margin:0}
+.brief .recall{padding:12px}.recall .btn{margin-top:7px;width:100%}.brief .recall p{margin:0 0 4px}.recall .small{font-size:.86rem}
+.helpFlag{display:block;font-size:.8rem;letter-spacing:.03em;color:#77472c}
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:12px}.twins canvas{margin-top:6px}
+dialog:has(.twins){max-width:min(94vw,1040px)}dialog:has(.fullPrompt){max-width:min(94vw,920px)}
+#pairNote,#revision,#predict{background:#fff;border:1px solid #c4c8bc;padding:12px;width:100%;min-height:65px;border-radius:10px;resize:vertical}
+dialog .row{flex-wrap:wrap}.skillPath .btn,.row .btn{white-space:normal}
+@media(max-width:1020px){.skillPath{align-items:flex-start;flex-direction:column;gap:15px}.stageTiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:620px){.skillPath,.evidencePath{padding:16px}.stageTiles{grid-template-columns:repeat(2,1fr)}.twins{grid-template-columns:1fr}.brief .recall:has(.phaseArt){display:block}.skillPath .row{width:100%}.skillPath .btn{flex:1}.spotStudy{gap:10px}.spotStudy h3{font-size:1.05rem}.sourceLink .grow{overflow-wrap:anywhere}.drillStep{margin-left:4px}}
+
+
+.assessmentIntro>div,.assessmentIntro .btn{min-width:0;max-width:100%}
+.assessmentIntro .btn{white-space:normal}
+@media(max-width:520px){.assessmentIntro,.gradGrid{grid-template-columns:minmax(0,1fr)}}
+
+.btn.advance{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;white-space:normal;min-height:62px;padding:12px 17px;line-height:1.32;width:100%;overflow-wrap:anywhere}
+.advance small{display:block;margin-bottom:3px;font-size:.76rem;letter-spacing:.025em;font-weight:520;opacity:.88}
+.advance>svg{flex-shrink:0}.finishLinks{justify-content:space-between}.finishLinks button{min-height:36px;white-space:normal}
+.lib .advance{margin-bottom:14px;max-width:600px;background:var(--wash)}
+.exerciseIndex{font-size:.85em;color:var(--dull);font-weight:500}
+.supportNotice{padding:7px 10px;background:#fff1df;border-radius:7px}
+dialog .pane:has(#revision) .wideFig{cursor:zoom-in}
+dialog:has(#revision):has(.zoomReview){max-width:min(960px,94vw)}
+dialog .pane:has(#revision) .wideFig.zoomReview{cursor:zoom-out;max-height:62vh;width:100%;object-fit:contain}

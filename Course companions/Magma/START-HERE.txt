@@ -1,0 +1,45 @@
+DRAWING PRACTICE
+Eight sheets for a tablet or a printed page
+
+Start with 01. Take one sheet at a time. The links in the accompanying
+Practice-sheets.pdf switch between practice and a worked example.
+
+IN MAGMA
+
+1. Unzip the pack. Open My boards, choose Import PSD and pick one file
+   from the PSD folder. Keep the answer hidden.
+2. Select the top layer, Draw here. Zoom in if that makes the marks easier.
+   Use a dark brush that contrasts with teal and orange.
+3. Try the task. Before revealing the answer, name one feature to compare,
+   such as the tilt of a hip, the shape of the handle opening or a long edge.
+4. Turn on the eye beside Answer. If you painted solid areas, lower the
+   opacity of Draw here or hide it briefly to see the example underneath.
+5. Name one specific discrepancy and the change you want to try. Hide
+   the answer again. Make a fresh layer for the new attempt. Keep both.
+6. Next session, try the same idea on a different subject without a model.
+   Small differences in brushwork are normal. Value, gesture and composition
+   allow many sound solutions. Aim for the relationship described on the sheet.
+
+PNG ALTERNATIVE
+
+Open the numbered sheet PNG at its original size. Add a drawing layer.
+Import the matching answer PNG as a new layer, aligned to the full canvas.
+Keep it hidden until you are ready. Both images are 2400 by 1704 pixels.
+The answer is transparent outside the practice area. Avoid trimming it.
+If your app crops transparent borders, use the PSD or compare in the PDF.
+
+OFF SCREEN
+
+Print just the first eight PDF pages or work on separate paper. A folded
+strip helps compare lengths. A length of cord can reproduce a curving line.
+For a direct overlay, print the matching answer at the same scale and hold
+the two pages against a window. If that is inconvenient, compare side by side.
+
+01  Straight lines and curves
+02  Measure a silhouette
+03  Turn an ellipse
+04  Share one vanishing point
+05  See the underside
+06  Simplify the light
+07  Find the supporting leg
+08  Move the focal point

@@ -1,0 +1,103 @@
+.inStudio{overscroll-behavior:none;overflow:hidden}
+.desk{height:100dvh;display:flex;flex-direction:column;background:#edede8}
+.desk .bar{flex:none;padding:12px 24px;gap:8px}.bar h3{margin-top:3px}.bar .kicker{font-size:.68rem}.bar .controls{display:flex;align-items:center;gap:14px}
+.bench{display:flex;flex:1;min-height:0}
+.brief{width:clamp(306px,28vw,425px);background:var(--bg);border-right:1px solid var(--line);padding:clamp(17px,2vw,32px);overflow:auto;gap:16px;font-size:clamp(.93rem,1.1vw,1.05rem)}
+.brief .between h2{font-size:clamp(1.55rem,2.2vw,2.1rem);line-height:1.09}.brief .between .iconbtn{margin-right:-8px}.brief .between{gap:5px}
+.plate{position:relative;border:1px solid var(--line);display:block;width:100%;background:#fff;border-radius:15px;overflow:hidden;line-height:0}
+.plate span{position:absolute;display:grid;place-items:center;right:5px;top:5px;border-radius:8px;background:#fff9;width:28px;height:28px}
+.demoBtns{margin:5px 0 8px;font-size:.86rem}.demoBtns .iconbtn{margin:0;background:#fff;border:1px solid var(--line);min-width:40px;height:38px}
+#demo p{color:var(--ink);min-height:3.1em}
+.task{border-top:1px solid var(--line);padding-top:18px}.task .kicker{margin-bottom:7px}
+.recall{padding:22px 18px;border-radius:14px;background:var(--wash)}.recall p{margin-top:12px}
+dialog:has(#bigDemo){max-width:min(910px,95vw)}.work#preview{max-height:30vh;border:1px solid var(--line);border-radius:12px}
+.easel{display:flex;flex:1;min-width:0;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:16px clamp(12px,2.2vw,38px);gap:16px;container-type:size}
+.paper{width:min(100%,calc(160cqh - 209px));aspect-ratio:1.6;box-shadow:0 4px 17px #29261c10,0 1px 2px #2826230d;position:relative;border-radius:7px;overflow:hidden;touch-action:none;background:#fff}
+.paper canvas{display:block;width:100%;height:100%;position:absolute;inset:0;touch-action:none;-webkit-touch-callout:none;user-select:none;cursor:crosshair}
+.paper canvas.erase{cursor:cell}.toolbox{display:flex;flex-wrap:wrap;gap:3px;border-radius:15px;background:white;border:1px solid var(--line);justify-content:center;align-items:center;box-shadow:0 3px 9px #30271506;padding:5px;user-select:none;max-width:100%}
+.toolbox .iconbtn[aria-pressed=true]{background:var(--warm);color:#c13917}.toolbox .iconbtn[data-act="tool:guide"]{color:#46789b}.toolbox .iconbtn[data-act="tool:guide"][aria-pressed=true]{background:#e4f1fc}.vr{height:20px;width:1px;background:var(--line);margin:0 6px}
+#width{width:clamp(64px,8vw,130px);accent-color:var(--red);margin-inline:6px 0;cursor:pointer}#weight{font-size:.78rem;width:23px;text-align:center;font-variant-numeric:tabular-nums}
+.sheetfoot{width:min(100%,calc(160cqh - 209px));font-size:.85rem;color:#62645c;min-height:29px}.sheetfoot .help{font-size:inherit}.sheetfoot span{display:flex;align-items:center;gap:7px}
+.solo .brief{display:none}
+@container(max-width:700px){.toolbox{gap:2px}.toolbox .iconbtn{min-width:37px;height:40px}.vr{margin:0 2px}#width{width:70px}}
+@container(max-width:540px){.toolbox{max-width:360px}.vr{display:none}.paper,.sheetfoot{width:min(100%,calc(160cqh - 282px))}}
+@media(max-width:880px),(orientation:portrait) and (max-width:1250px){
+ .desk .bar{padding:10px 13px}.bench{flex-direction:column;overflow:auto}.brief{display:grid;grid-template-columns:1fr 1.1fr;grid-template-rows:auto auto 1fr auto;gap:10px 22px;width:100%;max-height:40dvh;flex:none;border:0;border-bottom:1px solid var(--line);padding:17px 5%}
+ .brief #demo,.brief .recall{grid-area:1/2/5/3;align-self:start}.brief .recall{align-self:center}.brief .task{padding-top:12px}.brief #demo p{min-height:0}.brief .plate{max-width:420px;margin:auto}.easel{min-height:330px;padding:10px 2%;gap:10px}.brief .between h2{font-size:1.65rem}.brief .btn{min-height:41px}
+}
+@media(max-width:600px){
+ .desk .bar{padding:8px 6px}.bar .controls,.bar .flex{gap:2px}.bar h3{font-size:1.04rem}.bar .btn{font-size:.81rem;padding:0 10px;min-height:40px}.bar .btn svg{display:none}.bar .kicker{font-size:.6rem}.brief{display:flex;max-height:39dvh;padding:13px 6%;font-size:.9rem}.brief #demo{width:100%;max-width:360px;margin:auto}
+ .brief>.between{order:-2}.brief>.task{order:-1;padding:0;border:0}.brief .recall{padding:10px;display:flex;align-items:center;gap:12px}.brief .recall p{margin:0}.easel{min-height:360px}.sheetfoot{font-size:.77rem}.brief .btn{flex:none}.bar .iconbtn{min-width:36px}.hero .cta{flex-wrap:wrap}
+}
+@media(max-height:570px) and (orientation:landscape){.desk .bar{padding:5px 12px}.bar h3{font-size:1rem}.bench{flex-direction:row}.brief{display:flex;max-height:none;width:32%;padding:14px}.easel{padding:4px 12px;min-height:0;gap:4px}.paper{width:min(100%,calc(160cqh - 99px))}.toolbox{flex-wrap:nowrap;max-width:100%;overflow-x:auto;justify-content:safe center}.toolbox .iconbtn{min-width:33px;height:36px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Keep the page and controls separate, so a zoomed canvas cannot cover buttons. */
+.desk .easel{gap:12px;padding:14px clamp(8px,1.8vw,28px)}
+.easel .toolbox{flex:none;max-width:100%}
+.workZone{display:flex;flex:0 1 auto;align-items:stretch;width:100%;aspect-ratio:1.6;min-height:0;gap:10px;overflow:hidden}
+#viewport{flex:1;min-width:0;min-height:0;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;container-type:size;touch-action:none;user-select:none;border-radius:8px}
+#viewport .paper{position:relative;flex:none;width:min(100cqw,160cqh);max-width:none;transform-origin:center;cursor:crosshair}
+#viewport.panning,#viewport.panning canvas{cursor:grab}#viewport.panning:active,#viewport.panning:active canvas{cursor:grabbing}
+#viewport.selecting canvas{cursor:crosshair}#viewport.selecting:has(#selectionBox:not([hidden])) canvas{cursor:move}
+#selectionBox{position:absolute;pointer-events:none;outline:1.5px dashed #1264a2;box-shadow:0 0 0 1px white;background:#1287c009;transform-origin:center}
+.easel .sheetfoot{width:100%;min-height:34px;flex:none;gap:4px}.sheetfoot .flex{gap:10px;flex:none}
+#signal{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#signal svg{flex:none}
+.artBtn{height:38px;padding:0 10px;gap:6px;white-space:nowrap;border-radius:10px;font-size:.85rem;font-weight:620;background:var(--wash);color:#45473f}
+.artBtn:hover:not(:disabled){background:#edeae0}.artBtn[aria-pressed=true],.artBtn[aria-pressed=true]:hover{color:#ac361b;background:var(--warm)}
+#viewRead{height:32px;background:transparent;color:#62645c;font-variant-numeric:tabular-nums}#viewRead:hover{background:#fff9}
+#artPanel{width:252px;max-width:40%;display:flex;flex-direction:column;gap:5px;min-height:0;background:#fff;border:1px solid var(--line);border-radius:15px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.artTabs{display:flex;position:sticky;top:0;background:#fff;z-index:1;border-bottom:1px solid var(--line);padding:6px 3px;gap:2px}
+.artTabs .artBtn{font-size:.67rem;flex:1;gap:3px;flex-direction:column;min-width:0;padding:0 3px;height:45px}
+.artTabs .artBtn:not([aria-pressed=true]){background:white}
+#artDetails{display:flex;flex-direction:column;gap:11px;padding:0 12px 14px;font-size:.87rem}
+#artDetails p{font-size:.79rem;line-height:1.45}
+#artDetails .between{margin-bottom:-6px}
+#artDetails .iconbtn,#referencePane .iconbtn{min-width:36px;height:36px}
+#artDetails .danger{color:#ad3b25}.artRow,.layerRow{display:flex;align-items:center;gap:6px}.artRow .artBtn{flex:1;padding:0 6px}
+.artRow .iconbtn,.layerRow .iconbtn{background:var(--bg)}
+.layerList{display:grid;gap:4px}.layerRow .artBtn{flex:1;min-width:0;justify-content:flex-start;overflow:hidden;text-overflow:ellipsis}
+.artRange{display:grid;grid-template-columns:1fr auto;font-weight:560}.artRange output{font-variant-numeric:tabular-nums;color:var(--dull)}
+.artRange input{grid-column:1/-1;width:100%;height:28px;margin:1px 0 0;accent-color:var(--red);cursor:pointer}
+#layerName{width:100%;padding:10px 12px;border:1px solid #ccc9c3;border-radius:10px}
+#referencePane{flex:0 0 29%;position:relative;min-width:0;background:#f9f8f4;overflow:hidden;border-radius:10px}
+#referencePane [data-act="art:inspect"],#referencePane img{width:100%;height:100%;display:block;object-fit:contain}
+#referencePane .iconbtn{position:absolute;right:6px;top:6px;background:#fff;color:var(--ink)}
+dialog:has(#refZoom){max-width:min(92vw,1120px)}#refZoom{max-height:70vh;object-fit:contain}
+@container(max-width:830px){
+ .toolbox .iconbtn{min-width:37px;height:39px}#artPanel{width:222px}
+ #artDetails{padding:0 9px 10px}.artRow,.layerRow{gap:3px}.artRow .artBtn{font-size:.78rem}
+ .easel .toolbox{gap:2px}.easel #width{width:70px}.easel .vr{margin:0 2px}
+}
+@container(max-width:620px){
+ .easel .toolbox{max-width:365px}.easel .vr{display:none}
+ .workZone.withPanel{flex:auto;display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(140px,44%);gap:6px}
+ .workZone.withPanel #viewport{grid-column:2;grid-row:1}.workZone.withPanel #artPanel{grid-column:1/-1;grid-row:2;width:100%;max-width:none;display:grid;grid-template-columns:78px 1fr;gap:6px}
+ .workZone.withPanel #referencePane{grid-column:1;grid-row:1;width:23cqw}
+ .artTabs{display:grid;grid-template-columns:1fr;position:static;align-self:start;gap:1px;border-bottom:0;border-right:1px solid var(--line);padding:3px}
+ .artTabs .artBtn{flex-direction:row;height:32px;justify-content:start;font-size:.72rem}
+ .artTabs .artBtn svg{width:16px}.sheetfoot #signal{font-size:.76rem}.sheetfoot .flex{gap:2px}
+ .sheetfoot .help{gap:4px}.sheetfoot #viewRead{font-size:.74rem;padding:0 5px}
+}
+@media(max-width:880px),(orientation:portrait) and (max-width:1250px){
+ .desk .easel{gap:7px;min-height:384px;padding:8px 10px}.desk .easel:has(.withPanel){min-height:min(550px,78dvh)}
+}
+@media(max-width:880px) and (min-height:571px),(orientation:portrait) and (max-width:1250px){
+ .bench:has(.withPanel) .brief{max-height:min(30dvh,calc(100dvh - 635px));min-height:62px}
+}
+@media(max-height:570px) and (orientation:landscape){
+ .desk .easel,.desk .easel:has(.withPanel){min-height:0;padding:6px;gap:4px}
+ .easel .toolbox{flex-wrap:nowrap;max-width:100%;overflow:auto}
+ .workZone.withPanel{display:flex}.workZone.withPanel #artPanel{display:flex;width:215px;max-width:50%}
+ .artTabs{display:flex;width:100%;border:0}.artTabs .artBtn{flex-direction:column;justify-content:center;font-size:.61rem;height:39px}
+ @container(max-width:570px){
+  .easel .toolbox [data-act="art:layers"],.easel .toolbox [data-act="art:view"]{display:none}
+  .easel .toolbox .iconbtn{min-width:34px;height:36px}.easel #width{width:54px}
+ }
+}
+/* The full Tools menu also contains the layer and view shortcuts. Keep Focus
+   and Save PNG reachable, even on a narrow phone or short desktop window. */
+@container(max-width:350px){
+ .easel .toolbox [data-act="art:layers"],.easel .toolbox [data-act="art:view"]{display:none}
+}
+
